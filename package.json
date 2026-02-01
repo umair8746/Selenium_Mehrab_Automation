@@ -1,0 +1,31 @@
+{
+  "name": "mehrab-automation",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --loader ts-node/esm ./node_modules/@cucumber/cucumber/bin/cucumber-js --import support/world.ts --import step-definitions/**/*.ts --format json:./reports/cucumber_report.json features/**/*.feature",
+    "report": "node generate-report.cjs",
+    "test:report": "npm run test && npm run report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@cucumber/cucumber": "^12.2.0",
+    "chai": "^6.2.0"
+  },
+  "devDependencies": {
+    "@types/chai": "^5.2.3",
+    "@types/cucumber": "^6.0.1",
+    "@types/node": "^24.9.1",
+    "@types/selenium-webdriver": "^4.35.2",
+    "chromedriver": "^141.0.4",
+    "cucumber": "^6.0.7",
+    "multiple-cucumber-html-reporter": "^3.9.3",
+    "selenium-webdriver": "^4.38.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "type": "module"
+}

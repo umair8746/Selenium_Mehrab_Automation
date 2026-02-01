@@ -1,0 +1,151 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "login-functionality;user-logs-in-with-valid-credentials",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "User logs in with valid credentials",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am on the Home page",
+            "match": {
+              "location": "file:/home/umair/mehrab-automation/mehrab-automation/step-definitions/01-login.steps.ts:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 8985991159
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "I click the login button",
+            "match": {
+              "location": "file:/home/umair/mehrab-automation/mehrab-automation/step-definitions/01-login.steps.ts:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 9348411605
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "I enter valid username and password",
+            "match": {
+              "location": "file:/home/umair/mehrab-automation/mehrab-automation/step-definitions/01-login.steps.ts:25"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1085691226
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "I should see the dashboard page",
+            "match": {
+              "location": "file:/home/umair/mehrab-automation/mehrab-automation/step-definitions/01-login.steps.ts:29"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 257811380
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "login-functionality",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Login Functionality",
+    "tags": [],
+    "uri": "features/01-login.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "create-opportunity-functionality;worshiper-creates-the-opportunity-for-the-mosque",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Worshiper creates the Opportunity for the mosque",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am on the Home page after LoggedIn",
+            "match": {
+              "location": "file:/home/umair/mehrab-automation/mehrab-automation/step-definitions/02-createOpportunity.steps.ts:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 13853931
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "I click on Create New Opportunity button",
+            "match": {
+              "location": "file:/home/umair/mehrab-automation/mehrab-automation/step-definitions/02-createOpportunity.steps.ts:17"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6512537678
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "I should be navigated to the Opportunity Request Form page",
+            "match": {
+              "location": "file:/home/umair/mehrab-automation/mehrab-automation/step-definitions/02-createOpportunity.steps.ts:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3929104394
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "I fill the Opportunity Request Form",
+            "match": {
+              "location": "file:/home/umair/mehrab-automation/mehrab-automation/step-definitions/02-createOpportunity.steps.ts:24"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 12481558801,
+              "error_message": "TimeoutError: Waiting for element to be located By(xpath, //div//span[contains(text(),'حدد نوع الفرعي')])\nWait timed out after 10158ms\n    at /home/umair/mehrab-automation/mehrab-automation/node_modules/selenium-webdriver/lib/webdriver.js:929:22\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)"
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "create-opportunity-functionality",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Create Opportunity Functionality",
+    "tags": [],
+    "uri": "features/02-createOpportunity.feature"
+  }
+]
